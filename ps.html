@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link type="text/css" rel="stylesheet" href="./ps.css"></head>
+
+</head>
+<div class = "card">
+    <h2>Electrity Bill Calculator</h2>
+    <h3>2500030127_V bhargavi</h3>
+    <hr>
+    <h4>Current Tarrif slabs</h4>
+    <table border = "1">
+        <tr>
+            <th>Units</th>
+            <th>Rate per Unit (in Rs.)</th>
+        </tr>
+        <tr>
+            <td>0-100</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>101-200</td>
+            <td>7</td>
+        </tr>
+        <tr>
+            <td>201 and above</td>
+            <td>10</td>
+        </tr>
+    </table>
+    <hr>
+    <label>Enter Units Consumed:</label>
+    <br>
+    <input type="number" id="unit" placeholder="Enter units consumed">
+
+    <button onclick="calculateBill()">calculate</button>
+
+    <p id="result"></p>
+</div>
+
+<script src="ps.js"></script>
+
+</div>
+<body>
+    
+</body>
+</html>
